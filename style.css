@@ -158,3 +158,76 @@ a:hover, button:hover {
     }
 
 }
+/* Theme Toggle Button */
+
+#theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    margin: 0 auto 15px 0;
+    border-radius: 50%;
+    background-color: #2563EB;
+    color: white;
+}
+
+#theme-toggle:hover {
+    background-color: #7C3AED;
+}
+
+/* Theme Icons */
+
+#sun-icon {
+    display: none;
+}
+
+body.dark-mode #moon-icon {
+    display: none;
+}
+
+body.dark-mode #sun-icon {
+    display: block;
+}
+
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #111827;
+    color: #E5E7EB;
+}
+
+body.dark-mode h1 {
+    background-color: #5B21B6;
+}
+
+body.dark-mode h2 {
+    color: #C4B5FD;
+}
+
+body.dark-mode p {
+    background-color: #1F2937;
+    color: #E5E7EB;
+}
+
+body.dark-mode .service-card {
+    background-color: #1F2937;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .service-card h3 {
+    color: #93C5FD;
+}
+
+body.dark-mode .service-card svg {
+    color: #C4B5FD;
+}
+
+body.dark-mode #theme-toggle {
+    background-color: #374151;
+}
+
+body.dark-mode #theme-toggle:hover {
+    background-color: #7C3AED;
+}
